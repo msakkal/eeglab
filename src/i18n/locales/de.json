@@ -1,0 +1,133 @@
+{
+  "nav": {
+    "atlas": "EEG-Atlas",
+    "home": "Startseite",
+    "concepts": "EEG-Konzepte",
+    "montages": "Montagen",
+    "waveforms": "Wellenformen",
+    "findings": "Klinische Befunde",
+    "sandbox": "Sandkasten",
+    "quiz": "Quiz",
+    "artifacts": "Artefakte",
+    "reading_algorithm": "EEG-Auswertung",
+    "report_builder": "EEG-Bericht",
+    "sidebar": "Navigationsleiste",
+    "main": "Hauptnavigation"
+  },
+  "atlas": {
+    "subtitle": "Wellenformen, Muster der gesamten Ableitung, klinischer Kontext und ähnliche Befunde in einem verknüpften Nachschlagewerk."
+  },
+  "home": {
+    "hero_tag": "Interaktive EEG-Ausbildung",
+    "hero_title": "EEGLab",
+    "hero_subtitle": "Üben Sie die EEG-Auswertung an simulierten Ableitungen. Lernen Sie normale Rhythmen und Artefakte kennen und testen Sie Ihr Wissen zu klinischen Befunden.",
+    "cta_start": "Lernen beginnen",
+    "cta_sandbox": "Sandkasten öffnen",
+    "modules": "Lernmodule"
+  },
+  "concepts": {
+    "title": "EEG-Konzepte",
+    "intro": "Die Elektroenzephalographie (EEG) misst die vom Gehirn erzeugte elektrische Aktivität über Elektroden, die auf der Kopfhaut platziert werden.",
+    "what_is_eeg": "Was ist EEG?",
+    "neuron_dipole": "Das Neuron als Dipol",
+    "post_synaptic": "Postsynaptische Potentiale",
+    "summation": "Summation & Volumenleitung",
+    "electrodes_impedance": "Elektroden & Impedanz",
+    "differential_amplification": "Differenzverstärkung",
+    "placement_1020": "Elektrodenplatzierung & 10-20-System",
+    "frequency_bands": "Frequenzbänder",
+    "propagation": "Epileptische Feldpropagation"
+  },
+  "montages": {
+    "title": "Montagen",
+    "subtitle": "Eine Montage definiert, wie EEG-Kanäle aus Elektrodenpaaren abgeleitet werden.",
+    "referential": "Referenziell",
+    "bipolar": "Bipolar",
+    "laplacian": "Laplacian",
+    "average_ref": "Durchschnittsreferenz",
+    "longitudinal": "Longitudinal Bipolar (Doppelte Banane)",
+    "transverse": "Transversal Bipolar",
+    "select_montage": "Montage auswählen",
+    "try_it": "Interaktiv ausprobieren"
+  },
+  "waveforms": {
+    "title": "Wellenformen",
+    "subtitle": "Lernen Sie die Bausteine von EEG-Mustern zu erkennen.",
+    "spike": "Spike",
+    "sharp_wave": "Steile Welle",
+    "polyspike": "Polyspike",
+    "spike_wave": "Spike-und-Welle",
+    "slowing": "Verlangsamung",
+    "burst_suppression": "Burst-Suppression",
+    "alpha": "Alpha",
+    "beta": "Beta",
+    "theta": "Theta",
+    "delta": "Delta"
+  },
+  "findings": {
+    "title": "Klinische Befunde",
+    "subtitle": "Normale vs. pathologische EEG-Muster.",
+    "normal": "Normal",
+    "abnormal": "Abnormal",
+    "epileptiform": "Epileptiform",
+    "non_epileptiform": "Nicht-Epileptiform",
+    "categories": {
+      "normal": "Normal",
+      "benign_variant": "Benigne Varianten",
+      "epileptiform": "Epileptiform",
+      "periodic": "Periodisch (Intensiv)",
+      "abnormal": "Nicht-epileptiform abnorm",
+      "coma": "Komamuster"
+    }
+  },
+  "sandbox": {
+    "title": "EEG-Sandkasten",
+    "subtitle": "Generieren und erkunden Sie EEG-Signale interaktiv.",
+    "controls": "Signalsteuerung",
+    "montage": "Montage",
+    "add_artifact": "Artefakt injizieren",
+    "add_spike": "Spike injizieren",
+    "noise_level": "Rauschen",
+    "sensitivity": "Empfindlichkeit",
+    "speed": "Ablaufgeschwindigkeit",
+    "channels": "Kanäle"
+  },
+  "common": {
+    "learn_more": "Mehr erfahren",
+    "interactive": "Interaktiv",
+    "loading": "Lädt…",
+    "language": "Sprache",
+    "skip_to_content": "Zum Hauptinhalt springen"
+  },
+  "quiz": {
+    "subtitle": "Testen Sie Ihr Wissen über EEG-Muster, Montagen und klinische Befunde."
+  },
+  "reading_algorithm": {
+    "title": "Algorithmus zur EEG-Auswertung",
+    "subtitle": "Eine systematische Schritt-für-Schritt-Methode zur Auswertung und Befundung eines EEGs."
+  },
+  "report_builder": {
+    "title": "EEG-Berichtsgenerator",
+    "subtitle": "Beobachtete Befunde auswählen und einen strukturierten EEG-Berichtsentwurf erstellen."
+  },
+  "artifacts": {
+    "subtitle": "Häufige EEG-Artefakte mit Mehrkanal-Beispielen und Identifikationsanleitungen.",
+    "detail_tabs": {
+      "overview": "Übersicht",
+      "identify": "Identifikation",
+      "differentiate": "Abgrenzung",
+      "reduce": "Reduktion",
+      "clinical": "Klinische Notiz"
+    }
+  },
+  "annotations": {
+    "labels": {
+      "spike": "Spike",
+      "sharp_wave": "Steile Welle",
+      "artifact": "Artefakt",
+      "eye_blink": "Lidschlag",
+      "seizure_onset": "Anfallsbeginn",
+      "note": "Notiz"
+    }
+  }
+}
